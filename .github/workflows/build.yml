@@ -13,6 +13,7 @@ jobs:
         with:
           gradle-version: '8.9'
       - run: unzip Napo-android.zip
+              - run: echo "android.useAndroidX=true" > Napo/gradle.properties
       - run: gradle -p Napo assembleDebug
       - uses: actions/upload-artifact@v4
         with:
